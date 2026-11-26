@@ -1,0 +1,1 @@
+[Download SetupMan](https://github.com/LaurensVR3/SetupMan/releases/latest) · [Report a problem](https://github.com/LaurensVR3/SetupMan/issues/new/choose) · [Discussions](https://github.com/LaurensVR3/SetupMan/discussions) · [Help test SetupMan](Help-test-SetupMan)

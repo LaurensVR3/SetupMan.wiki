@@ -1,0 +1,58 @@
+# Setup pages and values
+
+Open a setup from a track page. A setup page has four tabs: **Setup**, **History**, **Lap times** and **Notes & details**, plus **Fuel calculator** and **More** at the top right.
+
+![A setup page: the values laid out like the game's setup screens](images/setup-values.jpg)
+
+## The Setup tab
+
+Values are laid out like the game's own setup screens. For ACC that is the tabs Tyres, Electronics, Fuel & strategy, Mechanical grip, Dampers and Aero, with the game's own names, and per-wheel settings side by side (left front, right front, left rear, right rear).
+
+Values are shown as the game shows them:
+
+| Setting | Shown as |
+|---|---|
+| Camber, toe, caster | degrees (caster from the car's own table) |
+| Ride height | mm |
+| Wheel rate | N/m |
+| Brake bias | % |
+| Tyre pressure | psi |
+| Dampers and other step settings | clicks, as the game shows them |
+
+For ACC, SetupMan knows these numbers for every car. For AC, it reads them from the car's data in the installed game. AC EVO stores real values already. Where SetupMan doesn't know a car, you see the game's own steps (clicks).
+
+- **Grey values** are ignored when comparing setups (car name, tyre set, telemetry laps, ACC's fuel-per-lap estimate). See [Comparing setups](Comparing-setups).
+- **Also show hidden settings** shows values the game keeps in the file but doesn't show on its setup screens.
+
+## Changing values
+
+For ACC and AC, click **Change values**, use − and +, then:
+
+- **Save as new version**: the setup changes, the old version is kept in its history.
+- **Save as new setup**: a copy with a new name.
+
+![Changing values with − and +](images/setup-edit.jpg)
+
+With [folder management](Folder-management) enabled, the game receives the change straight away. SetupMan does not know each car's limits, so check a changed value on the game's setup screen.
+
+## The More menu
+
+![The More menu of a setup](images/setup-more-menu.jpg)
+
+| Item | What it does |
+|---|---|
+| **Rename** | Give the setup a new name (in the game folder too, with folder management) |
+| **Adjust for another temperature** | [Adjusting for temperature](Adjusting-for-temperature) |
+| **Add to data pack…** | [Data packs and sharing](Data-packs-and-sharing) |
+| **Delete…** | Moves the setup to the bin (kept 30 days) |
+
+## Notes & details
+
+Your own notes, and the details SetupMan read from the name: initials, session (Q, R, Endurance), temperature, game version, lap time and your codes. Correct them here when the name reads wrong. See [Setup names](Setup-names).
+
+![Notes and details](images/setup-notes.jpg)
+
+## Related
+
+- [Versions and families](Versions-and-families): the History tab
+- [Lap times and sessions](Lap-times-and-sessions): the Lap times tab

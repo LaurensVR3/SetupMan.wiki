@@ -1,1 +1,72 @@
-Welcome to the SetupMan wiki!
+# SetupMan wiki
+
+SetupMan is a free setup manager and telemetry tool for **Assetto Corsa Competizione**, **Assetto Corsa**, **AC EVO** and **AC Rally**. It keeps every version of every setup, records the laps you drive with them, plans fuel and pit stops, and analyses your telemetry.
+
+![The SetupMan start page with the four games and the latest changes](images/overview.jpg)
+
+This wiki follows the same structure as SetupMan itself. Every page explains what a feature does, how to use it, and where it helps to know how SetupMan works out its numbers.
+
+## Where to start
+
+| I want to... | Read |
+|---|---|
+| Install SetupMan and find my way | [Installing SetupMan](Installing-SetupMan), [First start and the overview](First-start-and-the-overview) |
+| Know what works in my game | [Supported games](Supported-games) |
+| Tidy up years of setups | [Workflow: tidy a messy setups folder](Workflow-Tidy-a-messy-setups-folder) |
+| Prepare for tonight's race | [Workflow: a race weekend](Workflow-Race-weekend) |
+| Find out where I lose time | [Workflow: find where you lose time](Workflow-Find-where-you-lose-time) |
+| Understand a number SetupMan shows | [How it is calculated](Calculations) |
+| Help make SetupMan better | [Help test SetupMan](Help-test-SetupMan) |
+
+## The parts of SetupMan
+
+**Setups**
+[Setup pages and values](Setup-pages-and-values) ·
+[Versions and families](Versions-and-families) ·
+[Comparing setups](Comparing-setups) ·
+[Duplicates](Duplicates) ·
+[Folder management](Folder-management) ·
+[Setup names](Setup-names) ·
+[Adjusting for temperature](Adjusting-for-temperature) ·
+[Data packs and sharing](Data-packs-and-sharing)
+
+**Driving and racing**
+[Lap times and sessions](Lap-times-and-sessions) ·
+[Setup recognition](Setup-recognition) ·
+[Race prep](Race-prep) ·
+[Fuel calculator](Fuel-calculator) ·
+[Pit stop advice](Pit-stop-advice)
+
+**Telemetry**
+[Telemetry overview](Telemetry-overview) ·
+[Lap analysis](Lap-analysis) ·
+[3D track view](3D-track-view) ·
+[Brakes and the extra log](Brakes-and-the-extra-log) ·
+[AC telemetry recording](AC-telemetry-recording)
+
+**How it is calculated**
+[Overview of all calculations](Calculations)
+
+**Workflows**
+[A race weekend](Workflow-Race-weekend) ·
+[Tidy a messy setups folder](Workflow-Tidy-a-messy-setups-folder) ·
+[Find where you lose time](Workflow-Find-where-you-lose-time) ·
+[Share setups and laps](Workflow-Share-setups-and-laps) ·
+[Pit stop advice on a tablet](Workflow-Pit-stop-advice-on-a-tablet) ·
+[Move to a new PC](Workflow-Move-to-a-new-PC)
+
+**Good to know**
+[Other devices and network](Other-devices-and-network) ·
+[Backups and your data](Backups-and-your-data) ·
+[Safety and performance](Safety-and-performance) ·
+[Troubleshooting](Troubleshooting) ·
+[FAQ](FAQ) ·
+[Glossary](Glossary)
+
+## In short
+
+- **Your setups are safe.** SetupMan only reads your setups folder until you enable [folder management](Folder-management), and it backs the folder up before it changes anything.
+- **Everything stays on your PC.** No account, no tracking. See [Backups and your data](Backups-and-your-data).
+- **The Manual inside SetupMan** (top bar → Manual) covers the same ground in short form.
+
+![SetupMan in dark mode](images/overview-dark.jpg)
