@@ -8,6 +8,9 @@ This page lists what helps most, most important first. Pick whatever fits what y
 
 1. Do one of the tests below.
 2. In SetupMan: **Settings → About → Feedback → Send a test report**, or open the [test report form](https://github.com/LaurensVR3/SetupMan/issues/new?template=3-test-report.yml) here. Tick what you tried and worked, and say what didn't.
+
+   ![Settings → About: the feedback buttons and the log](images/settings-about.jpg)
+
 3. Attach `setupman.log` if something was off (Settings → About → **Open log folder**): it shows what SetupMan saw. Your Windows user name, computer name, network addresses and network folders are left out; your setup names are in it.
 
 A value, limit or name that differs from the game? Use the **[values form](https://github.com/LaurensVR3/SetupMan/issues/new?template=2-values.yml)**, one per car. Questions: [Discussions](https://github.com/LaurensVR3/SetupMan/discussions).

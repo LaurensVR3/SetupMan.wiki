@@ -8,6 +8,10 @@ During a session in ACC, AC or AC EVO, the **Pit stop** page in the top bar show
 - **How this is calculated** explains the numbers.
 - SetupMan does not change the pit menu itself: enter the values in the game.
 
+![The Pit stop page late in the first stint of a one-hour race at Imola (values of a recorded race)](images/pit-stop-race.jpg)
+
+![The same on a phone](images/pit-stop-phone.jpg)
+
 Outside a session the page says so:
 
 ![The Pit stop page outside a session](images/pit-stop.jpg)

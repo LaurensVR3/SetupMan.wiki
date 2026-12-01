@@ -17,7 +17,7 @@ Setups hidden from the game can be compared too (their newest version). On a set
 
 The **Similarity map** tab shows how alike every pair of setups is, as a percentage of settings that are the same. Darker means more alike; a thick border marks duplicates (at least 95% the same). Click a square to compare those two.
 
-![The similarity map of 22 setups](images/track-similarity.jpg)
+![The similarity map of the setups of one car on one track](images/track-similarity.jpg)
 
 ## Ignored settings
 

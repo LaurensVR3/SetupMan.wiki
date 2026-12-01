@@ -2,7 +2,7 @@
 
 Assetto Corsa and AC Rally write no telemetry files of their own. So SetupMan **records it** while you drive, into MoTeC files in the same format as ACC's. Everything on the Telemetry pages then works as it does for ACC: lap lists, lap analysis, track maps, turns and data packs. The files also open in MoTeC i2.
 
-![The Telemetry page with the AC choice (example data)](images/telemetry-ac.jpg)
+![The Telemetry page with the sessions SetupMan recorded in AC](images/telemetry-ac.jpg)
 
 ## What is recorded
 

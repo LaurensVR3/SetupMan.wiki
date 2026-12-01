@@ -2,7 +2,7 @@
 
 Select **3D** on the Track card of the [lap analysis](Lap-analysis). Every lap is drawn on its own driving line on the real, hilly track, with a wall standing on it.
 
-![Two laps at Imola in 3D, with speed as the wall height](images/analysis-3d.jpg)
+![Two laps at Watkins Glen in 3D on an aerial photo, with speed as the wall height](images/analysis-3d.jpg)
 
 ## Controls
 

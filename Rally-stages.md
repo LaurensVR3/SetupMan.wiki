@@ -8,9 +8,13 @@ A stage you restart or leave is not kept.
 
 **Telemetry** → **AC Rally** shows every stage you drove, with its outline, time and cars. Stages of the same name are compared with each other; choose the setup on the session page, because AC Rally does not say which one is loaded.
 
+![A stage of AC Rally with its outline and times](images/rally-stage.jpg)
+
 ## Comparing two runs
 
 Select two runs and **Compare laps**. They are compared by the **position along the stage**, not by the distance driven, so corners still line up after a spin, driving back, or a reset to the track. The result shows where the second run gained or lost time.
+
+![Two runs of a stage compared, with the resets marked on the map and the graphs](images/rally-analysis.jpg)
 
 ## Resets to the track
 
@@ -19,6 +23,8 @@ A **round arrow** marks each reset, on the map, in 3D and on the graphs. The lap
 ## 3D on real roads
 
 Open the stage in [3D](3D-track-view). SetupMan looks the stage up by its name on OpenStreetMap and lays your run on the roads there. It counts only when nearly all of the run lies on roads and no other place fits, so a wrong place is never shown.
+
+![A stage in 3D on the real terrain](images/rally-3d.jpg)
 
 Not found? **Location…** accepts coordinates or a village a few kilometres away. Stages in places that don't exist can't be placed.
 

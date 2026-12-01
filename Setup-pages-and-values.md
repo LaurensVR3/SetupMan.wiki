@@ -39,6 +39,8 @@ With [folder management](Folder-management) enabled, the game receives the chang
 
 Point at a number to see the lowest and highest value the car allows. − and + follow the game's own steps.
 
+![A tyre pressure outside the limits of the car, marked in orange](images/setup-limits.jpg)
+
 | Game | Known for | Outside the limits |
 |---|---|---|
 | **AC EVO** | 71 cars, complete (one build of the game) | Refused. After a game update: marked in orange, until the limits are checked again |

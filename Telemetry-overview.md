@@ -59,6 +59,8 @@ Three tabs find a lap:
 
 On a track's **Sessions** tab, **Delete…** shows the files of a session. Confirm, and they go to the Windows **Recycle Bin**. Select laps to keep first: SetupMan cuts them into small files in its own folder, so they stay in Lap analysis (ACC and AC; not AC EVO). Lap times and session reports always stay.
 
+![Deleting the telemetry of a session: the laps to keep, and what moves to the Recycle Bin](images/dlg-delete-telemetry.jpg)
+
 When the Recycle Bin is switched off, too small or too full, or the files are on a network drive, nothing is deleted, because Windows would delete them for good. A deleted session with a copy in your [backup folder](Backups-and-your-data#telemetry-files) can be put back with **Restore telemetry…**.
 
 ## Laps that don't count
