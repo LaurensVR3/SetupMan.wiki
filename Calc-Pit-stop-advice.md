@@ -27,7 +27,7 @@ When you lead, in practice and qualifying, without the connection, or in AC: the
 - **Endurance setup**: the **longest stints** the tank and the server's stint limit allow, with the **last two stints equal**.
 - **Stops needed** = the mandatory stops left, or more when one stop can't add enough fuel.
 
-The tank size and the server's maximum stint time come from ACC during the race, so nothing needs to be saved per car or track. A setup counts as Endurance when one stint is longer than the Endurance setting (Settings → Games, 90 minutes by default), or when you set it per setup.
+The tank size and the server's maximum stint time come from ACC during the race, so nothing needs to be saved per car or track. A setup counts as Endurance when one stint is longer than the Endurance setting (Settings → Games, 45 minutes by default), or when you set it per setup.
 
 ## Tyre pressures
 

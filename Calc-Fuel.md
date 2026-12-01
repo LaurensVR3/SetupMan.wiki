@@ -13,15 +13,17 @@ The pit stop time is taken off because time in the pits is not spent driving lap
 
 **Without stops:**
 ```
-fuel = (laps + 1 out-lap) × fuel per lap + safety margin, rounded up
+fuel = (laps + formation lap) × fuel per lap + safety margin, rounded up
 ```
+
+The formation lap is 1 for a full one, the part you drive for a short one (30% unless measured), or 0 for none.
 
 Example: 45 min, 1:45.0, 3.2 L per lap, 2 L margin → 2700 s ÷ 105 s = 25.7 → **26 laps**; (26 + 1) × 3.2 = 86.4 + 2 = 88.4 → **89 L**.
 
 **With stops:** the laps are split over the stints in **whole laps** (never half a lap of extra fuel), as evenly as possible, with the extra lap(s) in the later stints.
 
 ```
-start fuel = (laps of stint 1 + 1 out-lap) × fuel per lap + safety margin, rounded up
+start fuel = (laps of stint 1 + formation lap) × fuel per lap + safety margin, rounded up
 each stop  = laps of that stint × fuel per lap, rounded up   (the safety margin is still in the tank)
 ```
 

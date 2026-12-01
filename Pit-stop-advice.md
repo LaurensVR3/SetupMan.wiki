@@ -1,6 +1,6 @@
 # Pit stop advice
 
-During an ACC or AC session, the **Pit stop** page in the top bar shows what to set in the pit menu for the next stop: **fuel to add** and **tyre pressures per tyre**.
+During a session in ACC, AC or AC EVO, the **Pit stop** page in the top bar shows what to set in the pit menu for the next stop: **fuel to add** and **tyre pressures per tyre**.
 
 - It fits one phone screen without scrolling.
 - It updates by itself, so it can stay open on a phone, tablet or second screen (see [Workflow: pit stop advice on a tablet](Workflow-Pit-stop-advice-on-a-tablet)).

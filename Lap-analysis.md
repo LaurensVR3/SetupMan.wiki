@@ -4,9 +4,9 @@ Tick up to **four laps** anywhere (Best laps, Setups, Sessions) and select **Com
 
 ![Lap analysis of two laps: result, track map, car, graphs and turns](images/analysis-full.jpg)
 
-The laps are put on top of each other **along the distance** from the line, each stretched to the length of the first lap so corners line up. The first lap is blue; the others are orange, teal and pink.
+The laps are put on top of each other **along the distance** from the line, each stretched to the length of the first lap so corners line up (rally stages: along the position on the stage). The first lap is blue; the others are orange, teal and pink.
 
-Laps are named "Lap n" within one session, by their setup when you compare setups, otherwise by their day; by their car when the cars differ. Each lap's card has **Make reference**, **Add to data pack**, **Remove** and, for the others, **Compare against this** (makes it the first lap).
+Laps are named "Lap n" within one session, by their setup when you compare setups, otherwise by their day; by their car when the cars differ. Each lap's card has **Make reference**, **Remove** and, for the others, **Compare against this** (makes it the first lap).
 
 ## Result
 
@@ -19,7 +19,7 @@ The difference over the lap, where the second lap lost and gained the most (clic
 ![Time difference and the Driver graphs](images/analysis-charts.jpg)
 
 - **Time difference** to the first lap: shaded red where the second lap loses time, green where it gains.
-- **Driver, Tyres, Brakes, Suspension**: ready-made sets of graphs. **Channels** picks any channel the file has; **Custom** remembers your own set.
+- **Driver, Tyres, Brakes, Suspension**: ready-made sets of graphs. **Channels** picks any channel the file has. **Add preset** keeps your own set of graphs, by name; the same on every device.
 - Point at a graph to read every lap at that point.
 - Drag to zoom in, double-click for the whole lap, **Ctrl + wheel** zooms, **Shift + wheel** moves along the lap.
 - Keyboard: arrow keys move the cursor, **+** and **−** zoom, **0** shows the whole lap.
@@ -27,6 +27,8 @@ The difference over the lap, where the second lap lost and gained the most (clic
 ![The Brakes set](images/analysis-brakes.jpg)
 
 ## Track map
+
+In rally stages, a round arrow marks every reset to the track: see [Rally stages](Rally-stages).
 
 The circuit with the official turn numbers: green where the second lap gains time, red where it loses. Click the map to move the cursor there. The map follows the car's real position when the [extra log](Brakes-and-the-extra-log) was recorded ("Map from car position"); otherwise it is calculated from speed and yaw rate. Choose **3D** for the [3D track view](3D-track-view).
 

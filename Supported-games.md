@@ -2,10 +2,12 @@
 
 | Game | Status |
 |---|---|
-| **Assetto Corsa Competizione (ACC)** | Everything in this wiki. Tested on a sim rig and in online races. |
-| **Assetto Corsa (AC)** | Setups, history, changing values, lap recording and pit stop advice. Telemetry recording comes in the next release. **Needs players to test.** |
-| **Assetto Corsa EVO (AC EVO)** | Setups and history, folder management. **Needs players to test.** |
-| **Assetto Corsa Rally (AC Rally)** | Setups and history, read only. **Needs players to test.** |
+| **Assetto Corsa Competizione (ACC)** | Everything in this wiki. Driven on a sim rig and in online races. |
+| **Assetto Corsa (AC)** | Setups, history, changing values with limits, lap recording, telemetry recording, pit stop advice, 3D. Driven on a sim rig. |
+| **Assetto Corsa EVO (AC EVO)** | Setups, history, changing values with limits, lap recording, pit stop advice, telemetry, 3D. Driven on a sim rig. |
+| **Assetto Corsa Rally (AC Rally)** | Setups, history, changing numbers with limits, stages with telemetry, 3D on real roads. Driven on a sim rig. |
+
+All of it was tried on **one** PC, with the cars and tracks one driver has. [Ten minutes of testing](Help-test-SetupMan) with yours helps most.
 
 The up-to-date feature table per game is in the repository: **[docs/COMPATIBILITY.md](https://github.com/LaurensVR3/SetupMan/blob/main/docs/COMPATIBILITY.md)**, and inside SetupMan under **Settings → About**.
 
@@ -23,17 +25,22 @@ What AC reports while you drive is less than ACC:
 - No valid-lap flag: every lap counts as valid.
 - No pit menu, mandatory stops, maximum stint time or rain tyres. The Pit stop page then shows the pressure change per tyre instead of the value to set.
 - No setup name. SetupMan uses the file the game opened last (needs a Windows setting, see [Setup recognition](Setup-recognition)) and the start fuel.
-- Setups in AC's `generic` folder (Any track) are not recognised automatically.
+- A setup of another track, or of AC's `generic` folder (Any track): the file the game opened decides, or you choose it. Laps are kept per track.
+- **Limits** come from the car's data in the installed game, mods included. Values outside are refused; only fuel is just marked.
 - `last.ini` is AC's copy of the last setup you loaded; SetupMan ignores it.
 
-AC writes no telemetry files of its own, so SetupMan will record AC's telemetry itself: see [AC telemetry recording](AC-telemetry-recording).
+AC writes no telemetry files of its own, so SetupMan records it: see [AC and AC Rally telemetry recording](AC-telemetry-recording).
 
 ### AC EVO
-Setups are `.carsetup` files. The file does not name its settings, so some setting names are SetupMan's best reading and may change. Values are already stored in real units. Changing values and live data wait until the game's format and interface are confirmed.
+Setups are `.carsetup` files. The file does not name its settings: the settings SetupMan is sure of can be changed, the others are only shown. Values are stored in real units.
+
+- **Limits** of 71 cars are known, with the game's steps. Values outside are refused. They belong to one build of the game: after an update they are only marked in orange, until they are checked again.
+- **Laps** are recorded, with pit stop advice. AC EVO does not show which setup you opened, so SetupMan goes by the **values** (fuel, TC, ABS); setups with equal values can't be told apart.
+- **Telemetry** comes from AC EVO's own MoTeC files (`Saved Games\ACE\MoTec`), for as many laps as the setup's Telemetry laps value.
 
 ### AC Rally
-AC Rally keeps all setups in one save file. SetupMan never writes that file: change, rename or remove setups in the game. Download gives the settings as text. As a rally game it has no pit stops, so no fuel plans or pit stop advice.
+AC Rally keeps all setups in one save file. SetupMan changes numbers in it only when you select **Write to AC Rally**, with the game closed and after a backup. New setups are made in the game. Limits of 20 cars are known; a value outside is marked in orange. **Stages** are recorded like laps, with telemetry and 3D: see [Rally stages](Rally-stages). There are no pit stops, so no fuel plans or pit stop advice.
 
 ## Help a game move forward
 
-The fastest way to get AC, AC EVO and AC Rally to the same level as ACC is a short test report from players: see [Help test SetupMan](Help-test-SetupMan).
+The fastest way forward is a short test report from players: see [Help test SetupMan](Help-test-SetupMan).

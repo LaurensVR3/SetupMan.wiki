@@ -39,6 +39,7 @@ The track page has four tabs:
 
 | Item | What it is for |
 |---|---|
+| **Setups** | Every game, car, track and setup (the start page) |
 | **Race prep** | Which setup to use tonight, with the fuel plan. [Race prep](Race-prep) |
 | **Fuel calculator** | Fuel for a race or qualifying. [Fuel calculator](Fuel-calculator) |
 | **Pit stop** | Live advice for the next stop while you drive. [Pit stop advice](Pit-stop-advice) |
@@ -46,7 +47,7 @@ The track page has four tabs:
 | **Manual** | The built-in manual |
 | **Settings** | Games, telemetry, backups, network and more |
 
-The built-in **Manual** has the same structure as this wiki, in seven tabs:
+The built-in **Manual** has the same structure as this wiki, in tabs:
 
 ![The built-in manual](images/manual.jpg)
 
@@ -58,11 +59,12 @@ While a game runs, the top bar also says so ("Game running", "Driving") and, dur
 
 | Tab | What you set there |
 |---|---|
-| **General** | Your initials, temperatures in names per author, LFM ID, theme |
+| **General** | Your initials, temperatures in names per author, theme, Start with Windows |
 | **Games** | Per game: show on overview, setups folder, folder management, target tyre pressures, pit stop standing time, Endurance |
-| **Telemetry** | MoTeC folder, extra log, AC recording, 3D photos |
+| **Telemetry** | MoTeC folders, extra log, AC and AC Rally recording, 3D photos |
 | **Comparing & history** | Near-duplicate and history thresholds |
-| **Backups & bin** | Folder backups, full backups, deleted setups |
-| **Data packs** | Imported packs, export your fastest laps |
+| **Backups & bin** | Backup folder, backups and restores, telemetry files, deleted setups |
+| **Data packs** | Data packs you made and imported |
+| **External platforms** | Your LFM ID |
 | **Network** | Phone, tablet and other PCs |
-| **About** | Version, features per game |
+| **About** | Version, feedback, the log, features per game |

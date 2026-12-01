@@ -37,4 +37,6 @@ With a reverse proxy such as **Nginx Proxy Manager** (NPM) on your network, ever
 
 ## On the PC itself
 
+The PC's own browser can be told apart from other devices: with a network name set, Settings → Network → **Recognise this browser on setupman.lan** marks it. Buttons that open a folder on the PC are then shown there, and hidden everywhere else.
+
 On the PC that runs SetupMan, `http://setupman.localhost` always works, without a port number when port 80 is free.

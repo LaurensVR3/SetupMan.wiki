@@ -4,7 +4,7 @@ SetupMan links telemetry to the sessions and setups you drove, so you can find a
 
 ## Where the telemetry comes from
 
-**ACC** writes MoTeC telemetry files itself, in `Documents\Assetto Corsa Competizione\MoTeC`. SetupMan reads them and **never changes, moves or deletes them**. **Settings → Telemetry** shows the folder and lets you choose another. New files are read in the background, never while you drive.
+**ACC** writes MoTeC telemetry files itself, in `Documents\Assetto Corsa Competizione\MoTeC`. SetupMan reads them and **never changes them**; it only moves them, to the Recycle Bin, when you [delete a session](#deleting-telemetry). **Settings → Telemetry** shows the folder and lets you choose another. New files are read in the background, never while you drive.
 
 ![Settings → Telemetry](images/settings-telemetry.jpg)
 
@@ -13,7 +13,9 @@ Good to know about ACC's files:
 - ACC keeps **one file for as long as you stay on a server**, so practice, qualifying and race can be in one file. SetupMan shows each session you drove as its own entry.
 - ACC saves a session again and again while you drive, and each save keeps the full data of its **last laps only**. SetupMan puts the saves together and shows every lap once. A lap no save has data for keeps its lap time and is marked **No data**.
 
-**AC** writes no telemetry, so SetupMan records it itself: see [AC telemetry recording](AC-telemetry-recording).
+**AC EVO** writes MoTeC files too (`Saved Games\ACE\MoTec`), for as many laps as the setup's Telemetry laps value. Layouts of a track are kept apart.
+
+**AC** and **AC Rally** write none, so SetupMan records them: see [AC and AC Rally telemetry recording](AC-telemetry-recording). In AC Rally a stage counts as a lap: [Rally stages](Rally-stages).
 
 Next to the game's telemetry, SetupMan writes its own small **extra log** (car position, fuel, brake wear and more): see [Brakes and the extra log](Brakes-and-the-extra-log).
 
@@ -52,6 +54,12 @@ Three tabs find a lap:
 - A session driven with several setups shows them per stint ("Setup A → Setup B") with a **Setup** column in the lap list; **Change per stint** corrects a stint's setup.
 - Tags: **Recorded** (SetupMan was running), **Extra log** (SetupMan's extra log exists).
 - **Show brake wear and temperatures**: see [Brakes and the extra log](Brakes-and-the-extra-log).
+
+## Deleting telemetry
+
+On a track's **Sessions** tab, **Delete…** shows the files of a session. Confirm, and they go to the Windows **Recycle Bin**. Select laps to keep first: SetupMan cuts them into small files in its own folder, so they stay in Lap analysis (ACC and AC; not AC EVO). Lap times and session reports always stay.
+
+When the Recycle Bin is switched off, too small or too full, or the files are on a network drive, nothing is deleted, because Windows would delete them for good. A deleted session with a copy in your [backup folder](Backups-and-your-data#telemetry-files) can be put back with **Restore telemetry…**.
 
 ## Laps that don't count
 

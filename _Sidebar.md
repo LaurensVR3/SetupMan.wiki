@@ -27,7 +27,8 @@
 - [Lap analysis](Lap-analysis)
 - [3D track view](3D-track-view)
 - [Brakes and the extra log](Brakes-and-the-extra-log)
-- [AC telemetry recording](AC-telemetry-recording)
+- [Rally stages](Rally-stages)
+- [AC and AC Rally recording](AC-telemetry-recording)
 
 **How it is calculated**
 - [Overview](Calculations)

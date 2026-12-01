@@ -26,7 +26,7 @@ Everything you have (setups, history, notes, laps, settings) lives in `%APPDATA%
 2. Replace `SetupMan.exe` with the new one, in the same folder.
 3. Start it. **Settings → About** shows the version.
 
-Want a safety net first? Make a full backup in **Settings → Backups & bin** (see [Backups and your data](Backups-and-your-data)).
+Want a safety net first? **Back up now** in **Settings → Backups & bin** (see [Backups and your data](Backups-and-your-data)). Coming from 0.25 or older: everything is kept.
 
 ## Next
 

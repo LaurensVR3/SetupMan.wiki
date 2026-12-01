@@ -20,6 +20,10 @@ A game also restarts its lap clock when the car is sent back to the pits or a se
 
 The usual length and turning are the middle of all such laps on that track. Cuts and resets are short or turn the wrong amount. Other laps are shown greyed ("Out-lap", "In-lap", "Not a full lap") and not counted. Laps through the pit lane are full laps.
 
+## Stages
+
+In AC Rally, a stage is a full lap when its **length** fits (within 3% of the usual one); turning is not looked at, because a spin or a slow corner is part of driving a stage. Two runs are compared by the **position along the stage**. A reset to the track is found when the position jumps further than the car could have driven in the real time between readings.
+
 ## ACC's saves put together
 
 ACC saves a session **again and again** while you drive, each time the session so far, and names the file after the **save time**. So:
@@ -43,7 +47,7 @@ At every point along the lap: the time the second lap took to get there − the 
 
 ## Track map
 
-From the extra log's **car position** when it exists ("Map from car position"). Otherwise calculated from speed and yaw rate, never mirrored.
+From the extra log's **car position** when it exists ("Map from car position"); a rally stage always uses it. Otherwise calculated from speed and yaw rate, never mirrored.
 
 ## Turns and their reasons
 

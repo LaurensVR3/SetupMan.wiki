@@ -17,7 +17,10 @@
 | **Auto-rename** | Giving new saves a standard name automatically. |
 | **Session** | One practice, qualifying or race session in the game. |
 | **Stint** | The laps between two pit stops. Each stint can have its own setup. |
-| **Valid lap** | A lap the game counts as valid (ACC; every AC lap counts). |
+| **Valid lap** | A lap the game counts as valid (ACC and AC EVO; every AC lap counts). |
+| **Stage** | In AC Rally, from the start line to the finish line. A stage counts as a lap. |
+| **Reset** | In AC Rally, being put back on the road. Marked with a round arrow. |
+| **Limits** | The lowest and highest value a car allows. Orange: outside them. |
 | **Clean lap** | A valid lap that is not an out-lap, in-lap or lap with a stop. Used for averages. |
 | **Full lap** | A telemetry lap that starts and ends at the line and is as long as the track. Pit lane laps included. |
 | **No data** | A telemetry lap ACC kept only the lap time of. |
@@ -28,6 +31,7 @@
 | **Manual setup select** | The bar that asks which setup you drive when SetupMan isn't sure. |
 | **Pit lane time** | The time a stop costs apart from standing still. |
 | **Standing time** | The time the car stands still in the pit box. |
-| **Endurance** | A race setup whose stint is longer than the Endurance setting (90 minutes by default). |
-| **MoTeC** | The telemetry file format ACC writes (and SetupMan writes for AC). Opens in MoTeC i2. |
-| **LFM** | Low Fuel Motorsport, an online racing league platform for ACC. |
+| **Endurance** | A race setup whose stint is longer than the Endurance setting (45 minutes by default). |
+| **MoTeC** | The telemetry file format ACC and AC EVO write (and SetupMan writes for AC and AC Rally). Opens in MoTeC i2. |
+| **LFM** | Low Fuel Motorsport, an online racing platform. Your LFM ID is set in Settings → External platforms. |
+| **Backup folder** | A folder of your own (OneDrive, NAS, USB) SetupMan backs up to by itself. |

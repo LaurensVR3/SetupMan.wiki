@@ -19,21 +19,34 @@ Values are shown as the game shows them:
 | Tyre pressure | psi |
 | Dampers and other step settings | clicks, as the game shows them |
 
-For ACC, SetupMan knows these numbers for every car. For AC, it reads them from the car's data in the installed game. AC EVO stores real values already. Where SetupMan doesn't know a car, you see the game's own steps (clicks).
+For ACC, SetupMan knows these numbers for every car. For AC, it reads them from the car's data in the installed game. AC EVO and AC Rally store real values already. Where SetupMan doesn't know a car, you see the game's own steps (clicks).
 
 - **Grey values** are ignored when comparing setups (car name, tyre set, telemetry laps, ACC's fuel-per-lap estimate). See [Comparing setups](Comparing-setups).
 - **Also show hidden settings** shows values the game keeps in the file but doesn't show on its setup screens.
 
 ## Changing values
 
-For ACC and AC, click **Change values**, use − and +, then:
+Click **Change values**, use − and +, then:
 
 - **Save as new version**: the setup changes, the old version is kept in its history.
 - **Save as new setup**: a copy with a new name.
 
 ![Changing values with − and +](images/setup-edit.jpg)
 
-With [folder management](Folder-management) enabled, the game receives the change straight away. SetupMan does not know each car's limits, so check a changed value on the game's setup screen.
+With [folder management](Folder-management) enabled, the game receives the change straight away. AC Rally's save file only gets it with **Write to AC Rally**, with the game closed.
+
+## Limits
+
+Point at a number to see the lowest and highest value the car allows. − and + follow the game's own steps.
+
+| Game | Known for | Outside the limits |
+|---|---|---|
+| **AC EVO** | 71 cars, complete (one build of the game) | Refused. After a game update: marked in orange, until the limits are checked again |
+| **AC** | Every car of the installed game, mods included | Refused; fuel is only marked |
+| **ACC** | Nearly everything of 6 cars; pressures, caster and wheel rates of most others | Marked in orange, never refused |
+| **AC Rally** | 20 cars | Marked in orange, never refused |
+
+**Orange** means outside. A value that is already in your setup and outside stays; only a change you make yourself is checked. A setting without a limit has none that is known. A limit that is wrong? Please tell us: [values form](https://github.com/LaurensVR3/SetupMan/issues/new?template=2-values.yml).
 
 ## The More menu
 
@@ -43,7 +56,7 @@ With [folder management](Folder-management) enabled, the game receives the chang
 |---|---|
 | **Rename** | Give the setup a new name (in the game folder too, with folder management) |
 | **Adjust for another temperature** | [Adjusting for temperature](Adjusting-for-temperature) |
-| **Add to data pack…** | [Data packs and sharing](Data-packs-and-sharing) |
+| **Download … setup file** | The game's own file, without SetupMan's notes |
 | **Delete…** | Moves the setup to the bin (kept 30 days) |
 
 ## Notes & details

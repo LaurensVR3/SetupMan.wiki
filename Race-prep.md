@@ -35,7 +35,7 @@ Details: [Calculations: fuel](Calc-Fuel) and [Calculations: pit stop time loss](
 
 ## Low Fuel Motorsport
 
-With your LFM ID in **Settings → General**, Race prep shows your next LFM race: track, start time, session lengths, mandatory stops and the server's weather settings exactly as LFM sets them (for ACC: air temperature, cloud level, rain and randomness). These are settings, not a forecast; the link to the ACC weather simulator shows what weather they can give.
+With your LFM ID in **Settings → External platforms**, Race prep shows your next LFM race: track, start time, session lengths, mandatory stops and the server's weather settings exactly as LFM sets them (for ACC: air temperature, cloud level, rain and randomness). These are settings, not a forecast; the link to the ACC weather simulator shows what weather they can give.
 
 - Any other race can be shown by its race number.
 - **Next race in series** replaces a race with the one after it; **Remove** takes it off the list.

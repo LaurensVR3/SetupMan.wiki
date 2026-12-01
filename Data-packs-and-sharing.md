@@ -4,28 +4,21 @@ A **data pack** sends setups together with your laps and telemetry to other Setu
 
 ## Making a data pack
 
-Use **Add to data pack** on:
-- a setup (under **More**),
-- the setup list of a track page,
-- a session on the Telemetry page (the whole session with its setup),
-- a lap in Lap analysis.
+**Settings → Data packs → Create data pack**. Choose:
 
-The **Data pack** button at the bottom right reopens the selection.
+- **setups and laps**, or a **rule** that is looked up at every export: your fastest lap of every car on every track, or all your setups for a car,
+- per setup the **telemetry**: fastest lap, fastest lap per session, all valid laps, or selected sessions,
+- **Include lap time summary**, **Include version history** and **Include notes** (off by default).
 
 ![Create data pack: per setup, choose what goes in](images/dlg-datapack.jpg)
 
-Per setup you choose:
-- **Telemetry**: fastest lap, fastest lap per session, all valid laps, or selected sessions,
-- **Include lap time summary**,
-- **Include version history** and **Include notes** (off by default).
-
 Only the chosen laps are cut out of the telemetry files, about 1 to 2 MB per lap. The cut files also open in MoTeC i2. The pack names you by your **initials only** (Settings → General).
 
-**Export my fastest laps as data pack** (Settings → Data packs) exports your fastest lap of every car on every track, with the extra log where recorded, as reference laps for others.
+SetupMan **keeps what you chose**. **Edit** opens it again, and before the next export it lists what is new, updated or no longer included.
 
 ## Importing a data pack
 
-Use **Import data pack** on the start page or in Settings → Data packs, or drop the file on any page. SetupMan shows what is inside first.
+Use **Import data pack** in Settings → Data packs, or drop the file on the start page or a track page. SetupMan shows what is inside first.
 
 - Everything gets the **External** badge with the sender's initials.
 - You can compare their laps with yours and make one your reference lap.
@@ -44,6 +37,7 @@ The repository's [Shareables](https://github.com/LaurensVR3/SetupMan/tree/main/S
 
 ## Other ways to share
 
+- AC Rally setups can't be put in a data pack.
 - **Download** gives the game's own setup files in a ZIP, without SetupMan's notes, for the game or other tools. For AC Rally it gives the settings as text.
 - **Drop files** anywhere on a track page to add setups: the game's setup files, ZIP files or older shared setups (`.setupman` files).
 

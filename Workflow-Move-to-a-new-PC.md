@@ -4,10 +4,10 @@ Everything SetupMan knows lives in `%APPDATA%\SetupMan`. A **full backup** carri
 
 ## On the old PC
 
-1. **Settings → Backups & bin → Create full backup now**.
-2. **Download** it (or copy it from `%APPDATA%\SetupMan\full-backups`) to a USB stick or cloud folder.
+1. **Settings → Backups & bin → Download complete ZIP**, to a USB stick or cloud folder. With a **backup folder** that both PCs can reach, the backup is there already.
+2. For the telemetry files themselves: enable **Telemetry files** for the game in the same tab and let them be copied, or copy the game's folder yourself.
 
-A full backup holds every setup version, history, notes, lap times, settings, telemetry notes and reference laps, SetupMan's extra telemetry logs, and a backup of each setups folder. It does **not** hold the game's own telemetry files (ACC's MoTeC folder): copy that folder yourself if you want it.
+The ZIP holds every setup version, history, notes, lap times, settings, telemetry notes and reference laps, extra logs, kept laps and a backup of each setups folder.
 
 ![Settings → Backups & bin](images/settings-backups.jpg)
 

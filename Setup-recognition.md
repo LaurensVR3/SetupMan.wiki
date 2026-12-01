@@ -43,7 +43,15 @@ A setup you chose stays until you load another one. When you leave the pits with
 
 AC reports even less (no electronics in clicks, no pit menu). SetupMan therefore also uses **the setup file the game opened last**. That needs Windows to record when files are opened. **Settings → Games → Setup recognition** shows whether it does. To switch it on: open a Command Prompt as administrator, run `fsutil behavior set disablelastaccess 0`, and reload the page. SetupMan never changes this setting itself, and its own reads never change the last-opened time.
 
-When the opened file doesn't decide, SetupMan compares the start fuel (within 1.5 L), so with several setups on the same fuel you may need to choose. Setups in AC's `generic` (Any track) folder are not recognised automatically.
+When the opened file doesn't decide, SetupMan compares the start fuel (within 1.5 L), so with several setups on the same fuel you may need to choose. When there is no setup for the track you drive, SetupMan looks at the car's setups of other tracks, and always at AC's `generic` (Any track) folder: the file the game opened decides, or you choose it. Laps driven on another track are kept per track; **Copy setup to this track** makes it a setup of that track.
+
+## AC EVO
+
+AC EVO does not show which setup you opened, not even as an opened file. SetupMan compares **fuel, TC and ABS** with your setups for that car and track. Setups with equal values can't be told apart: use **Manual setup select**.
+
+## AC Rally
+
+AC Rally does not say which setup is loaded: choose it on the session page. A setup is saved for one stage but can be driven on every stage.
 
 ## Related
 

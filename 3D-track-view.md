@@ -24,4 +24,11 @@ Select **3D** on the Track card of the [lap analysis](Lap-analysis). Every lap i
 - **Aerial photo**: where a government offers aerial photos under an open licence (Zandvoort, Zolder, Spa, Nürburgring, Red Bull Ring, Paul Ricard, Barcelona, Valencia, Suzuka, the US tracks), **Download aerial photo** keeps them on this PC for offline use (a few MB to about 25 MB per track). Delete them in Settings → Telemetry.
 - The **terrain** is downloaded the first time you open a track in 3D and kept. The first time also places the game's track on the real map, which takes a few seconds.
 
-The 3D view works on 24 circuits that have race track lines in OpenStreetMap; Mount Panorama does not.
+## Which tracks
+
+- **24 circuits** are included, and need no search.
+- **Other circuits and modded AC tracks** are looked up on OpenStreetMap, by their coordinates or name, the first time you open them in 3D. The place counts only when your lap really lies on a race track there.
+- **Street circuits and rally stages** are placed on ordinary roads, from a lap or stage with the car position. The roads come from OpenFreeMap (OpenStreetMap data), once per track. See [Rally stages](Rally-stages).
+- **Location…** shows how a track was found and lets you enter coordinates or a name. Fictional tracks can't be placed.
+
+For a track that doesn't exist in real life, the Track card's map is the only view. Nothing is sent to a map service before you open 3D.

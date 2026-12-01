@@ -10,6 +10,7 @@ Enter:
 - **Race length** (minutes), **average lap time**, **fuel per lap**,
 - **Mandatory pit stops** and the **time lost per pit stop**,
 - **Safety margin** (2 L unless you change it) and **tank size** (optional, for warnings),
+- **Formation lap**: **Full lap** (the fuel measured in your recorded races with this car on this track, else one normal lap), **Short** (the part of a lap you drive) or **None**. Counted in the start fuel.
 - **Pit window** (optional): the time in the race when a stop is allowed, in minutes, as the race rules say.
 
 **Use my recorded numbers** fills in your average lap, best lap and fuel per lap measured on this car and track.
