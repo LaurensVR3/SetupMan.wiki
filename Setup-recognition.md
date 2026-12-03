@@ -49,6 +49,10 @@ When the opened file doesn't decide, SetupMan compares the start fuel (within 1.
 
 AC EVO does not show which setup you opened, not even as an opened file. SetupMan compares **fuel, TC and ABS** with your setups for that car and track. Setups with equal values can't be told apart: use **Manual setup select**.
 
+## LMU
+
+LMU does not report its setup either. SetupMan takes **the setup file LMU opened last**, which needs the same Windows setting as AC (see above). Laps driven before you load another setup stay with the first one.
+
 ## AC Rally
 
 AC Rally does not say which setup is loaded: choose it on the session page. A setup is saved for one stage but can be driven on every stage.

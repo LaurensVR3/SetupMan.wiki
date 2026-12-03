@@ -12,10 +12,13 @@ When something doesn't work as expected, this file shows what SetupMan saw. Your
 Settings → Games: set it to **Always** and choose its setups folder.
 
 **"No setups found".**
-Choose the folder that contains the car folders: `Documents\Assetto Corsa Competizione\Setups` for ACC, `Documents\Assetto Corsa\setups` for AC, `Saved Games\ACE\Car Setups` for AC EVO, and the folder with `CarSetupsDataSaveSlot.sav` for AC Rally (`%LOCALAPPDATA%\acr\Saved\SaveGames`).
+Choose the folder that contains the car folders: `Documents\Assetto Corsa Competizione\Setups` for ACC, `Documents\Assetto Corsa\setups` for AC, `Saved Games\ACE\Car Setups` for AC EVO, `<Steam library>\steamapps\common\Le Mans Ultimate\UserData\player\Settings` for LMU, and the folder with `CarSetupsDataSaveSlot.sav` for AC Rally (`%LOCALAPPDATA%\acr\Saved\SaveGames`).
 
 **The wrong setup was recognised.**
 Use **Change setup…** under the top bar while driving, or on the setup's Lap times tab afterwards. In ACC, leave the pit strategy as the setup has it until you are out of the pits. See [Setup recognition](Setup-recognition).
+
+**LMU: no laps are recorded, or a notice says LMU shares no live data.**
+In LMU, switch on **Settings → Gameplay → Enable Plugins** and restart LMU. See [Le Mans Ultimate](Le-Mans-Ultimate).
 
 **AC never recognises the setup.**
 Check Settings → Games → Setup recognition: Windows must record when files are opened. See [Setup recognition: AC](Setup-recognition#ac).

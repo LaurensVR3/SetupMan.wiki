@@ -37,7 +37,7 @@ The repository's [Shareables](https://github.com/LaurensVR3/SetupMan/tree/main/S
 
 ## Other ways to share
 
-- AC Rally setups can't be put in a data pack.
+- AC Rally setups can't be put in a data pack. LMU setups, laps and telemetry can.
 - **Download** gives the game's own setup files in a ZIP, without SetupMan's notes, for the game or other tools. For AC Rally it gives the settings as text.
 - **Drop files** anywhere on a track page to add setups: the game's setup files, ZIP files or older shared setups (`.setupman` files).
 

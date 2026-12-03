@@ -4,6 +4,7 @@
 - [Installing SetupMan](Installing-SetupMan)
 - [First start and the overview](First-start-and-the-overview)
 - [Supported games](Supported-games)
+- [Le Mans Ultimate](Le-Mans-Ultimate)
 
 **Setups**
 - [Setup pages and values](Setup-pages-and-values)
@@ -28,7 +29,7 @@
 - [3D track view](3D-track-view)
 - [Brakes and the extra log](Brakes-and-the-extra-log)
 - [Rally stages](Rally-stages)
-- [AC and AC Rally recording](AC-telemetry-recording)
+- [AC, AC Rally and LMU recording](AC-telemetry-recording)
 
 **How it is calculated**
 - [Overview](Calculations)

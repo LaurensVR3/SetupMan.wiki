@@ -61,7 +61,7 @@ While a game runs, the top bar also says so ("Game running", "Driving") and, dur
 |---|---|
 | **General** | Your initials, temperatures in names per author, theme, Start with Windows |
 | **Games** | Per game: show on overview, setups folder, folder management, target tyre pressures, pit stop standing time, Endurance |
-| **Telemetry** | MoTeC folders, extra log, AC and AC Rally recording, 3D photos |
+| **Telemetry** | MoTeC folders, extra log, AC, AC Rally and LMU recording, 3D photos |
 | **Comparing & history** | Near-duplicate and history thresholds |
 | **Backups & bin** | Backup folder, backups and restores, telemetry files, deleted setups |
 | **Data packs** | Data packs you made and imported |

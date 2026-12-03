@@ -15,7 +15,7 @@ Good to know about ACC's files:
 
 **AC EVO** writes MoTeC files too (`Saved Games\ACE\MoTec`), for as many laps as the setup's Telemetry laps value. Layouts of a track are kept apart.
 
-**AC** and **AC Rally** write none, so SetupMan records them: see [AC and AC Rally telemetry recording](AC-telemetry-recording). In AC Rally a stage counts as a lap: [Rally stages](Rally-stages).
+**AC** and **AC Rally** write none, and **LMU**'s own files can't be read, so SetupMan records them: see [AC, AC Rally and LMU telemetry recording](AC-telemetry-recording). In AC Rally a stage counts as a lap: [Rally stages](Rally-stages).
 
 Next to the game's telemetry, SetupMan writes its own small **extra log** (car position, fuel, brake wear and more): see [Brakes and the extra log](Brakes-and-the-extra-log).
 

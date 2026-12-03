@@ -19,7 +19,7 @@ SetupMan is built to run next to a sim without being noticed:
 
 - **Idle**: well under 1% of one CPU core (measured around 0.05%). Nothing polls heavily.
 - **Folder changes** come from Windows notifications, not from scanning again and again.
-- **While driving**: scanning pauses. The live data is read once per second for lap recording, 10 times per second for the extra log, and 50 times per second for AC and AC Rally telemetry recording. Each reading is one small memory copy.
+- **While driving**: scanning pauses. The live data is read once per second for lap recording, 10 times per second for the extra log, and 50 times per second for AC, AC Rally and LMU telemetry recording. Each reading is one small memory copy.
 - **Telemetry indexing** waits until you stop driving. The first index of a large MoTeC folder (2,000 files, 43 GB) takes about 35 seconds in the background, once.
 - **Memory**: about 30 MB after a scan of 1,000 setups.
 

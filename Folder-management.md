@@ -1,6 +1,6 @@
 # Folder management
 
-A game lists every setup in its folder, which gets long. With **folder management** enabled (Settings → Games, for ACC, AC and AC EVO), SetupMan controls which setups the game lists. The rest stay stored in SetupMan.
+A game lists every setup in its folder, which gets long. With **folder management** enabled (Settings → Games, for ACC, AC, AC EVO and LMU), SetupMan controls which setups the game lists. The rest stay stored in SetupMan. LMU keeps the setups of every car of a track in one folder: only the setups of the car you choose are hidden or shown.
 
 ![Settings → Games: folder management per game](images/settings-games.jpg)
 

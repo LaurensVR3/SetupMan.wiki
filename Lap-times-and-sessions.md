@@ -1,6 +1,6 @@
 # Lap times and sessions
 
-While a game runs, SetupMan records every lap (in AC Rally every stage) you drive: lap time, whether it was valid (ACC and AC EVO), fuel used, air and track temperature, hot tyre pressures and tyre temperatures. No setting is needed; it starts when you drive.
+While a game runs, SetupMan records every lap (in AC Rally every stage) you drive: lap time, whether it was valid (ACC, AC EVO and LMU), fuel used, air and track temperature, hot tyre pressures and tyre temperatures. No setting is needed; it starts when you drive.
 
 ## Lap times tab of a setup
 
@@ -19,7 +19,7 @@ Click a session for its report.
 ![A session report: summary, stints and every lap](images/session-report.jpg)
 
 - **Summary**: laps, best, average of clean laps, consistency (standard deviation), fuel per lap, driving time, track and air temperature, average hot tyre pressures.
-- **Stints**: the parts between pit stops, each with its own setup. Swapped setups in the pits? Choose each stint's setup here; its laps move along.
+- **Stints**: the parts between pit stops, each with its own setup. Every run out of the pits or the garage is a stint of its own: it starts with an out-lap and ends with an in-lap (or a return to the garage). Laps recorded before 1.0.10 are split by a guess from the pit laps. Swapped setups in the pits? Choose each stint's setup here; its laps move along.
 - **Fuel**: litres in the tank and fuel used per lap, as a graph.
 - **Laps**: every lap with time, gap to the best, fuel used, temperatures and hot pressures per tyre. Out-laps and in-laps are marked.
 

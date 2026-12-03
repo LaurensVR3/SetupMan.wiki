@@ -16,7 +16,7 @@
 | **Naming standard** | Initials, session, temperature, game version, codes, then the rest of the name. |
 | **Auto-rename** | Giving new saves a standard name automatically. |
 | **Session** | One practice, qualifying or race session in the game. |
-| **Stint** | The laps between two pit stops. Each stint can have its own setup. |
+| **Stint** | One run out of the pits: the laps between two pit stops or garage visits. Each stint can have its own setup. |
 | **Valid lap** | A lap the game counts as valid (ACC and AC EVO; every AC lap counts). |
 | **Stage** | In AC Rally, from the start line to the finish line. A stage counts as a lap. |
 | **Reset** | In AC Rally, being put back on the road. Marked with a round arrow. |
@@ -32,6 +32,6 @@
 | **Pit lane time** | The time a stop costs apart from standing still. |
 | **Standing time** | The time the car stands still in the pit box. |
 | **Endurance** | A race setup whose stint is longer than the Endurance setting (45 minutes by default). |
-| **MoTeC** | The telemetry file format ACC and AC EVO write (and SetupMan writes for AC and AC Rally). Opens in MoTeC i2. |
+| **MoTeC** | The telemetry file format ACC and AC EVO write (and SetupMan writes for AC, AC Rally and LMU). Opens in MoTeC i2. |
 | **LFM** | Low Fuel Motorsport, an online racing platform. Your LFM ID is set in Settings → External platforms. |
 | **Backup folder** | A folder of your own (OneDrive, NAS, USB) SetupMan backs up to by itself. |

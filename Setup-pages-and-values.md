@@ -19,7 +19,7 @@ Values are shown as the game shows them:
 | Tyre pressure | psi |
 | Dampers and other step settings | clicks, as the game shows them |
 
-For ACC, SetupMan knows these numbers for every car. For AC, it reads them from the car's data in the installed game. AC EVO and AC Rally store real values already. Where SetupMan doesn't know a car, you see the game's own steps (clicks).
+For ACC, SetupMan knows these numbers for every car. For AC, it reads them from the car's data in the installed game. AC EVO and AC Rally store real values already. LMU stores a step number with the text the game showed: SetupMan shows that text, and after a change the value worked out from your other setups of the car ([Le Mans Ultimate](Le-Mans-Ultimate#setups)). Where SetupMan doesn't know a car, you see the game's own steps (clicks).
 
 - **Grey values** are ignored when comparing setups (car name, tyre set, telemetry laps, ACC's fuel-per-lap estimate). See [Comparing setups](Comparing-setups).
 - **Also show hidden settings** shows values the game keeps in the file but doesn't show on its setup screens.
@@ -47,6 +47,7 @@ Point at a number to see the lowest and highest value the car allows. − and + 
 | **AC** | Every car of the installed game, mods included | Refused; fuel is only marked |
 | **ACC** | Nearly everything of 6 cars; pressures, caster and wheel rates of most others | Marked in orange, never refused |
 | **AC Rally** | 20 cars | Marked in orange, never refused |
+| **LMU** | Not known yet | − and + change the game's steps |
 
 **Orange** means outside. A value that is already in your setup and outside stays; only a change you make yourself is checked. A setting without a limit has none that is known. A limit that is wrong? Please tell us: [values form](https://github.com/LaurensVR3/SetupMan/issues/new?template=2-values.yml).
 

@@ -1,8 +1,16 @@
 # Help test SetupMan
 
-SetupMan 1.0 works with all four games on **one** sim rig. Your PC, cars, tracks and mods are different, and that is what it needs now. Ten minutes and a short report help, **also when everything works**.
+SetupMan 1.0 works with all five games on **one** sim rig. Your PC, cars, tracks and mods are different, and that is what it needs now. Ten minutes and a short report help, **also when everything works**.
 
 This page lists what helps most, most important first. Pick whatever fits what you drive anyway.
+
+## Le Mans Ultimate, new in 1.0.10
+
+LMU was added last and has been driven with only a few cars. Switch on **Settings → Gameplay → Enable Plugins** first and restart LMU (see [Le Mans Ultimate](Le-Mans-Ultimate)).
+- Are your setups there, per car and track, with the values the garage shows?
+- Change a value in SetupMan (folder management on) and load the setup in LMU: is the change there, and does the value SetupMan showed next to the step match the garage?
+- Drive an out-lap, a few laps and an in-lap: are all laps there, the out-lap and in-lap marked, and a lap with a cut marked invalid?
+- Is the setup you drove named, and do speed, pedals, gear and the track map look right in Lap analysis?
 
 ## How to report
 
@@ -37,7 +45,7 @@ How limits work per game: [Setup pages and values](Setup-pages-and-values#limits
 ## 3. A changed setup in the game (5 minutes, no driving)
 
 **Back up first**: Settings → Backups & bin → that game → **Back up setups folder**.
-- ACC, AC, AC EVO: with [folder management](Folder-management) on, change a value, save, and check it on the game's setup screen.
+- ACC, AC, AC EVO, LMU: with [folder management](Folder-management) on, change a value, save, and check it on the game's setup screen.
 - AC Rally: close the game, change a value, select **Write to AC Rally**, start the game and check it.
 
 ## 4. Laps and setup recognition (10 minutes of driving)
@@ -61,7 +69,7 @@ Open a lap on a modded track in 3D. A circuit or street circuit (Macau, Pau, Mon
 
 ## 7. Telemetry
 
-- **AC and AC Rally** are recorded by SetupMan: do speed, pedals, gear and steering look right? Is the track map mirrored?
+- **AC, AC Rally and LMU** are recorded by SetupMan: do speed, pedals, gear and steering look right? Is the track map mirrored?
 - **AC EVO** and **ACC**: are all your sessions there, with the right laps and setups?
 - Open a file in **MoTeC i2**. Does it look the same there?
 

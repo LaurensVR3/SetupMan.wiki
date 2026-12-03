@@ -6,6 +6,7 @@
 | **Assetto Corsa (AC)** | Setups, history, changing values with limits, lap recording, telemetry recording, pit stop advice, 3D. Driven on a sim rig. |
 | **Assetto Corsa EVO (AC EVO)** | Setups, history, changing values with limits, lap recording, pit stop advice, telemetry, 3D. Driven on a sim rig. |
 | **Assetto Corsa Rally (AC Rally)** | Setups, history, changing numbers with limits, stages with telemetry, 3D on real roads. Driven on a sim rig. |
+| **Le Mans Ultimate (LMU)** | New in 1.0.10. Setups, history, changing values in steps, folder management, lap recording, telemetry recording, pit stop advice, 3D. Driven on a sim rig. |
 
 All of it was tried on **one** PC, with the cars and tracks one driver has. [Ten minutes of testing](Help-test-SetupMan) with yours helps most.
 
@@ -40,6 +41,9 @@ Setups are `.carsetup` files. The file does not name its settings: the settings 
 
 ### AC Rally
 AC Rally keeps all setups in one save file. SetupMan changes numbers in it only when you select **Write to AC Rally**, with the game closed and after a backup. New setups are made in the game. Limits of 20 cars are known; a value outside is marked in orange. **Stages** are recorded like laps, with telemetry and 3D: see [Rally stages](Rally-stages). There are no pit stops, so no fuel plans or pit stop advice.
+
+### LMU
+Setups are `.svm` files in the game's own folder, `UserData\player\Settings\<track>`, one folder per track for every car. Each setting is stored as a step number; SetupMan changes the step and shows the value the game will show where your other setups tell it. LMU needs **Settings → Gameplay → Enable Plugins** for laps and telemetry, and gives no lap time for out-laps, pit laps and laps with a cut: SetupMan times and marks those itself. Everything about LMU: [Le Mans Ultimate](Le-Mans-Ultimate).
 
 ## Help a game move forward
 

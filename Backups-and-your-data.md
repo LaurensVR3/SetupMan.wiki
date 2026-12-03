@@ -42,7 +42,7 @@ Everything is in `%APPDATA%\SetupMan` on your own PC (type it in Explorer's addr
 | `library.db` | Every setup version, notes, family trees, laps and sessions |
 | `backups\` | Setups folder backups, per game |
 | `full-backups\` | SetupMan backups, without a backup folder |
-| `telemetry\` | Extra telemetry logs, recorded AC and AC Rally sessions, kept laps and data pack telemetry |
+| `telemetry\` | Extra telemetry logs, recorded AC, AC Rally and LMU sessions, kept laps and data pack telemetry |
 | `backup-folder.json` | Which backup folder you chose |
 | `maps\` | Terrain and offline aerial photos for the 3D view |
 | `logos\` | Car and game logos, cached |
