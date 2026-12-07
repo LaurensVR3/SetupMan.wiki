@@ -1,8 +1,17 @@
 # Help test SetupMan
 
-SetupMan 1.0 works with all five games on **one** sim rig. Your PC, cars, tracks and mods are different, and that is what it needs now. Ten minutes and a short report help, **also when everything works**.
+SetupMan 1.0 works with five games on **one** sim rig, and three more (iRacing, RaceRoom, AMS2) have not been driven with at all yet. Your PC, cars, tracks and mods are different, and that is what it needs now. Ten minutes and a short report help, **also when everything works**.
 
 This page lists what helps most, most important first. Pick whatever fits what you drive anyway.
+
+## iRacing, RaceRoom and AMS2, new in 1.0.13
+
+These were added without the games at hand (see [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2)). Any drive helps:
+- While the game runs, Task Manager → Details: which program name does it have? SetupMan looks for `iRacingSim64DX11.exe`, `RRRE64.exe` and `AMS2AVX.exe`.
+- Are your setups there, under the right car and track? iRacing: click **Export** in the garage after saving; do the values in SetupMan match the garage? AMS2: set **Options → System → Shared Memory** to **Project CARS 2** first, then save two setups for one car and track during a session: do both appear there, and do their file names share the start and the end?
+- Drive three laps, one into the pits: does the top bar say **Driving**, are the laps there with the game's lap times, is a lap with a cut or incident invalid, and is the setup you drove named?
+- Pit stop page: does the fuel match the car? AMS2: does the brake bias match the in-car display, and the time left in a timed session?
+- Telemetry: do speed, pedals, gear and the track map look right in Lap analysis?
 
 ## Le Mans Ultimate, new in 1.0.10
 

@@ -7,6 +7,9 @@
 | **Assetto Corsa EVO (AC EVO)** | Setups, history, changing values with limits, lap recording, pit stop advice, telemetry, 3D. Driven on a sim rig. |
 | **Assetto Corsa Rally (AC Rally)** | Setups, history, changing numbers with limits, stages with telemetry, 3D on real roads. Driven on a sim rig. |
 | **Le Mans Ultimate (LMU)** | New in 1.0.10. Setups, history, changing values in steps, folder management, lap recording, telemetry recording, pit stop advice, 3D. Driven on a sim rig. |
+| **iRacing** | New in 1.0.13, **not yet driven with**. Setups with every version, values once iRacing has shown them, lap recording, telemetry recording, fuel advice, 3D. |
+| **RaceRoom** | New in 1.0.13, **not yet driven with**. Setups with every version, folder management, lap recording, telemetry recording, pit stop advice, 3D. |
+| **Automobilista 2 (AMS2)** | New in 1.0.13, **not yet driven with**. Setups with every version, lap recording, telemetry recording, pit stop advice, 3D. |
 
 All of it was tried on **one** PC, with the cars and tracks one driver has. [Ten minutes of testing](Help-test-SetupMan) with yours helps most.
 
@@ -44,6 +47,9 @@ AC Rally keeps all setups in one save file. SetupMan changes numbers in it only 
 
 ### LMU
 Setups are `.svm` files in the game's own folder, `UserData\player\Settings\<track>`, one folder per track for every car. Each setting is stored as a step number; SetupMan changes the step and shows the value the game will show where your other setups tell it. LMU needs **Settings → Gameplay → Enable Plugins** for laps and telemetry, and gives no lap time for out-laps, pit laps and laps with a cut: SetupMan times and marks those itself. Everything about LMU: [Le Mans Ultimate](Le-Mans-Ultimate).
+
+### iRacing, RaceRoom and AMS2
+All three encrypt their setup files: SetupMan keeps every file and version and records your laps with it, but can't change values. iRacing's values are shown once iRacing has shown them (click **Export** in the garage after saving). RaceRoom names setup files after the car. AMS2 names them itself, without car or track, and SetupMan learns them from your sessions; AMS2 needs **Options → System → Shared Memory: Project CARS 2**. Everything about these three: [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2).
 
 ## Help a game move forward
 

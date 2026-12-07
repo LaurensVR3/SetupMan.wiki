@@ -5,6 +5,7 @@
 - [First start and the overview](First-start-and-the-overview)
 - [Supported games](Supported-games)
 - [Le Mans Ultimate](Le-Mans-Ultimate)
+- [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2)
 
 **Setups**
 - [Setup pages and values](Setup-pages-and-values)
@@ -29,7 +30,7 @@
 - [3D track view](3D-track-view)
 - [Brakes and the extra log](Brakes-and-the-extra-log)
 - [Rally stages](Rally-stages)
-- [AC, AC Rally and LMU recording](AC-telemetry-recording)
+- [Recorded telemetry (AC, AC Rally, LMU and more)](AC-telemetry-recording)
 
 **How it is calculated**
 - [Overview](Calculations)

@@ -1,6 +1,6 @@
 # SetupMan wiki
 
-SetupMan is a free setup manager and telemetry tool for **Assetto Corsa Competizione**, **Assetto Corsa**, **AC EVO**, **AC Rally** and **Le Mans Ultimate**. It keeps every version of every setup, records the laps you drive with them, plans fuel and pit stops, and analyses your telemetry.
+SetupMan is a free setup manager and telemetry tool for **Assetto Corsa Competizione**, **Assetto Corsa**, **AC EVO**, **AC Rally** and **Le Mans Ultimate**, with first support for **iRacing**, **RaceRoom** and **Automobilista 2**. It keeps every version of every setup, records the laps you drive with them, plans fuel and pit stops, and analyses your telemetry.
 
 ![The SetupMan start page with the games and the latest changes](images/overview.jpg)
 
@@ -11,7 +11,7 @@ This wiki follows the same structure as SetupMan itself. Every page explains wha
 | I want to... | Read |
 |---|---|
 | Install SetupMan and find my way | [Installing SetupMan](Installing-SetupMan), [First start and the overview](First-start-and-the-overview) |
-| Know what works in my game | [Supported games](Supported-games), [Le Mans Ultimate](Le-Mans-Ultimate) |
+| Know what works in my game | [Supported games](Supported-games), [Le Mans Ultimate](Le-Mans-Ultimate), [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2) |
 | Tidy up years of setups | [Workflow: tidy a messy setups folder](Workflow-Tidy-a-messy-setups-folder) |
 | Prepare for tonight's race | [Workflow: a race weekend](Workflow-Race-weekend) |
 | Find out where I lose time | [Workflow: find where you lose time](Workflow-Find-where-you-lose-time) |
@@ -43,7 +43,7 @@ This wiki follows the same structure as SetupMan itself. Every page explains wha
 [3D track view](3D-track-view) ·
 [Brakes and the extra log](Brakes-and-the-extra-log) ·
 [Rally stages](Rally-stages) ·
-[AC, AC Rally and LMU recording](AC-telemetry-recording)
+[Recorded telemetry (AC, AC Rally, LMU and more)](AC-telemetry-recording)
 
 **How it is calculated**
 [Overview of all calculations](Calculations)
@@ -68,6 +68,7 @@ This wiki follows the same structure as SetupMan itself. Every page explains wha
 
 - **Your setups are safe.** SetupMan only reads your setups folder until you enable [folder management](Folder-management), and it backs the folder up before it changes anything.
 - **Everything stays on your PC.** No account, no tracking. See [Backups and your data](Backups-and-your-data).
+- **New in 1.0.13: [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2)**, not yet driven with: your report helps most.
 - **New in 1.0.10: [Le Mans Ultimate](Le-Mans-Ultimate).**
 - **Version 1.0 needs your PC.** It works on one sim rig; other cars, tracks and PCs have not been tried. [Help test SetupMan](Help-test-SetupMan): ten minutes is enough.
 - **The Manual inside SetupMan** (top bar → Manual) covers the same ground in short form.

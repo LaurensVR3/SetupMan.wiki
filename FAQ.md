@@ -33,6 +33,12 @@ AC doesn't report whether a lap was valid.
 **Where does AC Rally's telemetry come from?**
 The game writes none and documents nothing, so SetupMan records the fields the community found it fills (stage clock, distance, position, car physics). See [Rally stages](Rally-stages).
 
+**Why can't I change the values of an iRacing, RaceRoom or AMS2 setup?**
+These games encrypt their setup files. SetupMan keeps every file and version and records your laps with it, but doesn't break the encryption. iRacing's values are shown once iRacing has shown them: click **Export** in the garage after saving. See [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2).
+
+**Why are my AMS2 setups under "Car not known yet"?**
+AMS2's file names say neither car nor track. SetupMan learns them from the setups AMS2 saves or opens during a session. Set **Options → System → Shared Memory** to **Project CARS 2**, then load or save the setup in a session.
+
 **Why doesn't SetupMan recognise my setup in AC EVO?**
 AC EVO does not show which setup you opened. SetupMan goes by the values, so setups with the same fuel, TC and ABS look alike. Use **Manual setup select** under the top bar.
 

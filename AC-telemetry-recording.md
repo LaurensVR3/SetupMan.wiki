@@ -1,6 +1,6 @@
 # AC, AC Rally and LMU telemetry recording
 
-Assetto Corsa and AC Rally write no telemetry files of their own, and Le Mans Ultimate writes them in a format SetupMan can't read. So SetupMan **records it** while you drive, into MoTeC files in the same format as ACC's. Everything on the Telemetry pages then works as it does for ACC: lap lists, lap analysis, track maps, turns and data packs. The files also open in MoTeC i2.
+Assetto Corsa and AC Rally write no telemetry files of their own, and Le Mans Ultimate writes them in a format SetupMan can't read. So SetupMan **records it** while you drive, and does the same for iRacing, RaceRoom and AMS2 ([more about those](iRacing-RaceRoom-and-AMS2)), into MoTeC files in the same format as ACC's. Everything on the Telemetry pages then works as it does for ACC: lap lists, lap analysis, track maps, turns and data packs. The files also open in MoTeC i2.
 
 ![The Telemetry page with the sessions SetupMan recorded in AC](images/telemetry-ac.jpg)
 
