@@ -50,4 +50,4 @@ Everything is in `%APPDATA%\SetupMan` on your own PC (type it in Explorer's addr
 
 ## Privacy
 
-SetupMan has **no account, no tracking and no analytics**. It goes online only for logos (Wikimedia Commons, cached), your next LFM race (only with your LFM ID), 3D maps, roads, terrain and photos (only when you open a track in 3D or choose to download photos), and feedback buttons (only when you click one). The full list: **[docs/PRIVACY.md](https://github.com/LaurensVR3/SetupMan/blob/main/docs/PRIVACY.md)**.
+SetupMan has **no account, no tracking and no analytics**. It goes online only for logos (Wikimedia Commons, and iRacing's own logo page for the iRacing logo; cached), your next LFM race (only with your LFM ID), 3D maps, roads, terrain and photos (only when you open a track in 3D or choose to download photos), and feedback buttons (only when you click one). The full list: **[docs/PRIVACY.md](https://github.com/LaurensVR3/SetupMan/blob/main/docs/PRIVACY.md)**.
