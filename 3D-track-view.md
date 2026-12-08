@@ -30,7 +30,7 @@ Select **3D** on the Track card of the [lap analysis](Lap-analysis). Every lap i
 
 - **24 circuits** are included, and need no search.
 - **Other circuits and modded AC tracks** are looked up on OpenStreetMap, by their coordinates or name, the first time you open them in 3D. The place counts only when your lap really lies on a race track there.
-- **Street circuits and rally stages** are placed on ordinary roads, from a lap or stage with the car position. The roads come from OpenFreeMap (OpenStreetMap data), once per track. See [Rally stages](Rally-stages).
+- **Street circuits and rally stages** are placed on ordinary roads, from a lap or stage with the car position. A stage is first tried where the other stages of the same rally lie (AC Rally builds a rally on one map), then by its name. The roads come from OpenFreeMap (OpenStreetMap data), once per track. Mount Panorama ships with SetupMan as its road sections. See [Rally stages](Rally-stages).
 - **Location…** shows how a track was found and lets you enter coordinates or a name. Fictional tracks can't be placed.
 
 For a track that doesn't exist in real life, the Track card's map is the only view. Nothing is sent to a map service before you open 3D.
