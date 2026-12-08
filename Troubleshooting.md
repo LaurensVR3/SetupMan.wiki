@@ -39,7 +39,7 @@ Two of your setups have the same fuel, pit-strategy pressures and electronics (i
 ACC ride heights can differ a few mm (ACC adjusts them per track). For other values and limits, please send a [values report](https://github.com/LaurensVR3/SetupMan/issues/new?template=2-values.yml) with a screenshot of the game's setup screen.
 
 **A telemetry lap says "No data".**
-ACC kept only that lap's time. Give your setups Telemetry laps 99 (Settings → Telemetry) so ACC keeps every lap.
+ACC kept only that lap's time. Give your setups Telemetry laps 99 (Settings → Telemetry → Games) so ACC keeps every lap.
 
 **My session doesn't appear on the Telemetry page.**
 SetupMan reads telemetry only after you stop driving, and ACC writes its file when you leave the session. Use **Check for new files** on the Telemetry page.

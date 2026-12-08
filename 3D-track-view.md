@@ -2,7 +2,7 @@
 
 Select **3D** on the Track card of the [lap analysis](Lap-analysis). Every lap is drawn on its own driving line on the real, hilly track, with a wall standing on it.
 
-![Two laps at Watkins Glen in 3D on an aerial photo, with speed as the wall height](images/analysis-3d.jpg)
+![Two laps at Laguna Seca in 3D on satellite photos, with speed as the wall height](images/analysis-3d.jpg)
 
 ## Controls
 
@@ -20,8 +20,10 @@ Select **3D** on the Track card of the [lap analysis](Lap-analysis). Every lap i
 
 ## Photos and terrain
 
-- **Satellite**: sharp photos at every track with your own free **MapTiler** key (Settings → Telemetry). They load from MapTiler while you are online and are not stored.
-- **Aerial photo**: where a government offers aerial photos under an open licence (Zandvoort, Zolder, Spa, Nürburgring, Red Bull Ring, Paul Ricard, Barcelona, Valencia, Suzuka, the US tracks), **Download aerial photo** keeps them on this PC for offline use (a few MB to about 25 MB per track). Delete them in Settings → Telemetry.
+![Settings → Telemetry → 3D track view: the MapTiler key and the offline aerial photos](images/settings-telemetry.jpg)
+
+- **Satellite**: sharp photos at every track with your own free **MapTiler** key (Settings → Telemetry → 3D track view). They load from MapTiler while you are online and are not stored.
+- **Aerial photo**: where a government offers aerial photos under an open licence (Zandvoort, Zolder, Spa, Nürburgring, Red Bull Ring, Paul Ricard, Barcelona, Valencia, Suzuka, the US tracks), **Download aerial photo** keeps them on this PC for offline use (a few MB to about 25 MB per track). Delete them in Settings → Telemetry → 3D track view.
 - The **terrain** is downloaded the first time you open a track in 3D and kept. The first time also places the game's track on the real map, which takes a few seconds.
 
 ## Which tracks

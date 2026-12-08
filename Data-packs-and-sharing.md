@@ -7,8 +7,9 @@ A **data pack** sends setups together with your laps and telemetry to other Setu
 **Settings → Data packs → Create data pack**. Choose:
 
 - **setups and laps**, or a **rule** that is looked up at every export: your fastest lap of every car on every track, or all your setups for a car,
+- **single laps** from one table of all your laps with telemetry, newest first: filter by car, track, date, valid laps or laps with video, sort by any column, and use **Select all shown** or **Fastest lap per session**,
 - per setup the **telemetry**: fastest lap, fastest lap per session, all valid laps, or selected sessions,
-- **Include lap time summary**, **Include version history** and **Include notes** (off by default).
+- **Include lap time summary**, **Include version history** and **Include notes** (off by default), and **Include videos** to send the laps' [videos](Video-telemetry) along.
 
 ![Create data pack: per setup, choose what goes in](images/dlg-datapack.jpg)
 

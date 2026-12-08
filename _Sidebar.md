@@ -28,6 +28,7 @@
 - [Telemetry overview](Telemetry-overview)
 - [Lap analysis](Lap-analysis)
 - [3D track view](3D-track-view)
+- [Video telemetry](Video-telemetry)
 - [Brakes and the extra log](Brakes-and-the-extra-log)
 - [Rally stages](Rally-stages)
 - [Recorded telemetry (AC, AC Rally, LMU and more)](AC-telemetry-recording)

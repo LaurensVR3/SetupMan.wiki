@@ -4,9 +4,9 @@ From practice to the chequered flag, step by step.
 
 ## 1. Before practice
 
-- Check that the **extra telemetry log** is on (Settings → Telemetry). It measures your pit stops and brake wear.
+- Check that the **extra telemetry log** is on (Settings → Telemetry → Games). It measures your pit stops and brake wear.
 - For an LFM race: your **LFM ID** in Settings → External platforms.
-- ACC: give your setups **Telemetry laps 99** (Settings → Telemetry) so ACC keeps the data of every lap.
+- ACC: give your setups **Telemetry laps 99** (Settings → Telemetry → Games) so ACC keeps the data of every lap.
 
 ## 2. Practice
 

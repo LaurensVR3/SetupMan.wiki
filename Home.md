@@ -41,6 +41,7 @@ This wiki follows the same structure as SetupMan itself. Every page explains wha
 [Telemetry overview](Telemetry-overview) ·
 [Lap analysis](Lap-analysis) ·
 [3D track view](3D-track-view) ·
+[Video telemetry](Video-telemetry) ·
 [Brakes and the extra log](Brakes-and-the-extra-log) ·
 [Rally stages](Rally-stages) ·
 [Recorded telemetry (AC, AC Rally, LMU and more)](AC-telemetry-recording)
@@ -68,9 +69,10 @@ This wiki follows the same structure as SetupMan itself. Every page explains wha
 
 - **Your setups are safe.** SetupMan only reads your setups folder until you enable [folder management](Folder-management), and it backs the folder up before it changes anything.
 - **Everything stays on your PC.** No account, no tracking. See [Backups and your data](Backups-and-your-data).
-- **New in 1.0.13: [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2)**, not yet driven with: your report helps most.
+- **New in 1.1: [Video telemetry](Video-telemetry)** with OBS Studio: every lap on video, in step with its telemetry.
+- **New in 1.0.13: [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2)**, waiting for their first drivers: your report helps most.
 - **New in 1.0.10: [Le Mans Ultimate](Le-Mans-Ultimate).**
-- **Version 1.0 needs your PC.** It works on one sim rig; other cars, tracks and PCs have not been tried. [Help test SetupMan](Help-test-SetupMan): ten minutes is enough.
+- **Built and driven on a real sim rig**, every day since November 2026. Your PC, cars, tracks and mods make it better. [Help test SetupMan](Help-test-SetupMan): ten minutes is enough.
 - **The Manual inside SetupMan** (top bar → Manual) covers the same ground in short form.
 
 ![SetupMan in dark mode](images/overview-dark.jpg)

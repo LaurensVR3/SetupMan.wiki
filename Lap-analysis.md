@@ -21,12 +21,15 @@ The difference over the lap, where the second lap lost and gained the most (clic
 - **Time difference** to the first lap: shaded red where the second lap loses time, green where it gains.
 - **Driver, Tyres, Brakes, Suspension**: ready-made sets of graphs. **Channels** picks any channel the file has. **Add preset** keeps your own set of graphs, by name; the same on every device.
 - Point at a graph to read every lap at that point.
-- Drag to zoom in, double-click for the whole lap, **Ctrl + wheel** zooms, **Shift + wheel** moves along the lap.
+- **Drag** a graph to move along the lap, **Shift + drag** to zoom in on the dragged part, double-click for the whole lap, **Ctrl + wheel** zooms, **Shift + wheel** moves along the lap.
+- **Click** a graph to put the cursor there; with [video](Video-telemetry) the lap video jumps there too (and goes on playing if it was).
 - Keyboard: arrow keys move the cursor, **+** and **−** zoom, **0** shows the whole lap.
 
 ![The Brakes set](images/analysis-brakes.jpg)
 
 ## Track map
+
+The Track card shows the circuit in **2D**, in [3D](3D-track-view) on the real terrain, or as [video](Video-telemetry) when the laps were recorded with OBS.
 
 In rally stages, a round arrow marks every reset to the track: see [Rally stages](Rally-stages).
 

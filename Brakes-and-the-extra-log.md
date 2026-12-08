@@ -16,7 +16,7 @@ About **10 readings per second**, a few MB per hour, stored in SetupMan's own fo
 
 With it, the track map follows the car's real position, [brakes over a session](#brakes-over-a-session) shows the wear, the pit stop's standing time is measured, and the extra channels appear under **Channels** in the lap analysis, marked "extra".
 
-Enable or disable it in **Settings → Telemetry** (on by default). What each game can give differs: [Supported games](Supported-games).
+Enable or disable it in **Settings → Telemetry → Games** (on by default). What each game can give differs: [Supported games](Supported-games).
 
 ## Brakes over a session
 

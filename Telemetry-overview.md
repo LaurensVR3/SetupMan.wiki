@@ -4,12 +4,12 @@ SetupMan links telemetry to the sessions and setups you drove, so you can find a
 
 ## Where the telemetry comes from
 
-**ACC** writes MoTeC telemetry files itself, in `Documents\Assetto Corsa Competizione\MoTeC`. SetupMan reads them and **never changes them**; it only moves them, to the Recycle Bin, when you [delete a session](#deleting-telemetry). **Settings → Telemetry** shows the folder and lets you choose another. New files are read in the background, never while you drive.
+**ACC** writes MoTeC telemetry files itself, in `Documents\Assetto Corsa Competizione\MoTeC`. SetupMan reads them and **never changes them**; it only moves them, to the Recycle Bin, when you [delete a session](#deleting-telemetry). **Settings → Telemetry → Games** shows the folder and lets you choose another. New files are read in the background, never while you drive.
 
-![Settings → Telemetry](images/settings-telemetry.jpg)
+![Settings → Telemetry → Games](images/settings-telemetry-games.jpg)
 
 Good to know about ACC's files:
-- ACC keeps telemetry only for as many laps as the setup's **Telemetry laps** value (Electronics, at most 99). With folder management enabled, **Settings → Telemetry → Set telemetry laps to 99…** sets 99 in the setups that have fewer, after a backup of the folder. Nothing else changes and the setups get no new version.
+- ACC keeps telemetry only for as many laps as the setup's **Telemetry laps** value (Electronics, at most 99). With folder management enabled, **Settings → Telemetry → Games → Set telemetry laps to 99…** sets 99 in the setups that have fewer, after a backup of the folder. Nothing else changes and the setups get no new version.
 - ACC keeps **one file for as long as you stay on a server**, so practice, qualifying and race can be in one file. SetupMan shows each session you drove as its own entry.
 - ACC saves a session again and again while you drive, and each save keeps the full data of its **last laps only**. SetupMan puts the saves together and shows every lap once. A lap no save has data for keeps its lap time and is marked **No data**.
 

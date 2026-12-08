@@ -1,6 +1,6 @@
 # Help test SetupMan
 
-SetupMan 1.0 works with five games on **one** sim rig, and three more (iRacing, RaceRoom, AMS2) have not been driven with at all yet. Your PC, cars, tracks and mods are different, and that is what it needs now. Ten minutes and a short report help, **also when everything works**.
+SetupMan is driven every day on the developer's sim rig: ACC (also in online races), AC, AC EVO, AC Rally and Le Mans Ultimate, with more than 500 laps, 900 setups and 1,200 telemetry files behind it. What one rig can't show is how it does on **your** PC, with your cars, tracks, mods, graphics card and OBS. iRacing, RaceRoom and AMS2 are waiting for their first drivers. Ten minutes and a short report help, **also when everything works**.
 
 This page lists what helps most, most important first. Pick whatever fits what you drive anyway.
 
@@ -20,6 +20,14 @@ LMU was added last and has been driven with only a few cars. Switch on **Setting
 - Change a value in SetupMan (folder management on) and load the setup in LMU: is the change there, and does the value SetupMan showed next to the step match the garage?
 - Drive an out-lap, a few laps and an in-lap: are all laps there, the out-lap and in-lap marked, and a lap with a cut marked invalid?
 - Is the setup you drove named, and do speed, pedals, gear and the track map look right in Lap analysis?
+
+## Video telemetry, new in 1.1
+
+Tested with ACC and AC Rally on one PC (NVIDIA, a 5120 × 1440 screen). Set it up as described in [Video telemetry](Video-telemetry), then:
+- Drive three laps in Automatic mode: did the recording start when you left the pits and stop in the pit box? Is every lap in **Lap analysis → Video**?
+- **Game only** with the Source Record plugin: is the video only the game, at full size, with sound? While you stream too?
+- **Mark the lap timer** once: do the next recordings sync by themselves (the game's timer and SetupMan's lap time on the picture agree)?
+- Which game, graphics card (NVIDIA, AMD, Intel), screen size and OBS version did you use? Did the frame rate drop while recording?
 
 ## How to report
 

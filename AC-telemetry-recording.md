@@ -33,4 +33,4 @@ Samples sit on an exact real-time grid (a pause keeps running with the car stand
 
 ## Switching it off
 
-**Settings → Telemetry → Record telemetry** for each game. The switch covers both the recording and the extra log.
+**Settings → Telemetry → Games → Record telemetry** for each game. The switch covers both the recording and the extra log.
