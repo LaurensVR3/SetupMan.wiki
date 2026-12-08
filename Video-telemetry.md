@@ -52,7 +52,7 @@ Each video is placed in time by itself, usually within a frame or two.
 **Auto sync** puts every recording exactly in step, using the game's own lap timer on the picture:
 
 1. Press **Mark the lap timer** and drag a box around the running lap (or stage) time, as tight around the digits as you can.
-2. SetupMan remembers the box for that car, and tries it for other cars of the game until you mark theirs (a timer on the game's HUD is in the same place for every car, one on the dashboard is not).
+2. Say where it is: **On the HUD** (the game's own display, in the same place for every car: the box is used for every car of the game that has none of its own) or **On this car's dashboard** (this car only; every car's dashboard is different). In AC Rally only some cars show the stage time on the dashboard: switch the HUD on in the game for the others.
 3. From then on every new recording is synced by itself the first time you watch it: SetupMan reads the seconds around each lap's start and end in a small video you don't see, finds the moment the timer jumps back to zero (or the stage clock starts), and stores the correction.
 
 **Sync again** reads the timer again; **Mark the lap timer again** after you changed the HUD or the camera. If the timer is not found clearly, SetupMan says so and changes nothing.
@@ -69,7 +69,7 @@ Recordings stay until SetupMan's videos use more than the **disk limit** (100 GB
 - the last laps (you choose how many),
 - every lap you starred with **☆ Keep video** on its lap card.
 
-Kept laps are first cut out into short clips, without losing quality. Only recordings SetupMan made are ever deleted; recordings you start in OBS yourself are never touched. Videos are in **Videos\SetupMan** unless you choose another folder.
+Kept laps are first cut out into short clips, without losing quality. Only recordings SetupMan made are ever deleted; recordings you start in OBS yourself are never touched. A recording that Automatic mode started and that ends without a single lap (out of the pits and straight back in, a results screen that keeps the car running) goes to the Recycle Bin at once. Videos are in **Videos\SetupMan** unless you choose another folder.
 
 ## Data packs
 
