@@ -18,6 +18,7 @@ Two principles run through all of them:
 | Which setup to use tonight | Race prep | [Race prep ranking](Calc-Race-prep-ranking) |
 | Pressures and ducts for another temperature | Adjust for another temperature | [Temperature adjustment](Calc-Temperature-adjustment) |
 | Full laps, sessions, lap alignment, turns, brake wear | Telemetry, Lap analysis | [Telemetry](Calc-Telemetry) |
+| The fastest drivable combination of your laps | Lap analysis, track page | [Optimal lap](Optimal-lap#how-it-is-calculated) |
 
 ## Laps that count
 

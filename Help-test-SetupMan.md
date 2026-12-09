@@ -86,6 +86,7 @@ Open a lap on a modded track in 3D. A circuit or street circuit (Macau, Pau, Mon
 
 ## 7. Telemetry
 
+- **Optimal lap** (new in 1.1.5): on a track page, tab Sessions, press **Optimal lap** on a session with ten or more laps. Does it come out between your best lap and the best sectors added up? Do the joins (dots) sit on calm stretches? With older ACC laps without a car position too.
 - **AC, AC Rally and LMU** are recorded by SetupMan: do speed, pedals, gear and steering look right? Is the track map mirrored?
 - **AC EVO** and **ACC**: are all your sessions there, with the right laps and setups?
 - Open a file in **MoTeC i2**. Does it look the same there?

@@ -69,6 +69,7 @@ This wiki follows the same structure as SetupMan itself. Every page explains wha
 
 - **Your setups are safe.** SetupMan only reads your setups folder until you enable [folder management](Folder-management), and it backs the folder up before it changes anything.
 - **Everything stays on your PC.** No account, no tracking. See [Backups and your data](Backups-and-your-data).
+- **New in 1.1.5: [Optimal lap](Optimal-lap)**: the fastest lap you could really have driven, pieced together from your own laps; in the graphs, 2D, 3D and on video. Ready for AC EVO 0.10 and Le Mans Ultimate v1.5.
 - **New in 1.1: [Video telemetry](Video-telemetry)** with OBS Studio: every lap on video, in step with its telemetry.
 - **New in 1.0.13: [iRacing, RaceRoom and AMS2](iRacing-RaceRoom-and-AMS2)**, waiting for their first drivers: your report helps most.
 - **New in 1.0.10: [Le Mans Ultimate](Le-Mans-Ultimate).**

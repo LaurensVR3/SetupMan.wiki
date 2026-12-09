@@ -42,6 +42,7 @@ SetupMan records LMU 50 times per second into MoTeC files in `%APPDATA%\SetupMan
 
 ## Good to know
 
+- Checked with **LMU v1.5** (game version 15000) on the day it came out: its live data is the same for SetupMan.
 - **SimHub** and other tools keep LMU's live data open after the game closes. SetupMan only reads it while `Le Mans Ultimate.exe` runs, and only uses it when it comes from the LMU that runs now, so a session ends when you close LMU and the plugins notice also works with SimHub running.
 - The log (`setupman.log`) has a line for every recorded lap, with what LMU reported. Attach it to a report when something looks wrong.
 

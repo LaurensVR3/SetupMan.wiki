@@ -53,6 +53,7 @@ Three tabs find a lap:
 - Sessions SetupMan recorded get their setup automatically (and change along when you correct it). For older sessions, choose the setup in the list.
 - A session driven with several setups shows them per stint ("Setup A → Setup B") with a **Setup** column in the lap list; **Change per stint** corrects a stint's setup.
 - Tags: **Recorded** (SetupMan was running), **Extra log** (SetupMan's extra log exists).
+- **Optimal lap** opens the session's [optimal lap](Optimal-lap) against its fastest lap.
 - **Show brake wear and temperatures**: see [Brakes and the extra log](Brakes-and-the-extra-log).
 
 ## Deleting telemetry
@@ -69,4 +70,4 @@ Laps that are not full laps (out-lap, in-lap, a restart, a cut or being sent bac
 
 ## Reference laps
 
-The **star** makes a lap the **reference lap** for that car on that track (one per car per track). **Fastest vs reference** compares the two in one click.
+The **star** makes a lap the **reference lap** for that car on that track (one per car per track). **Fastest vs reference** compares the two in one click. An [optimal lap](Optimal-lap) can be the reference too.

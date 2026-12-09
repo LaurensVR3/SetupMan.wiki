@@ -27,6 +27,7 @@
 **Telemetry**
 - [Telemetry overview](Telemetry-overview)
 - [Lap analysis](Lap-analysis)
+- [Optimal lap](Optimal-lap)
 - [3D track view](3D-track-view)
 - [Video telemetry](Video-telemetry)
 - [Brakes and the extra log](Brakes-and-the-extra-log)

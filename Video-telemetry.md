@@ -43,6 +43,7 @@ The controls are in a column left of the videos:
 - **Telemetry on the picture**: lap time, gap, speed, gear, pedals and steering, each can be switched off.
 - **Playback**: Space plays, the arrow keys step one frame, 0.25× and 0.5× slow it down, 2× and 4× speed it up.
 - **The graphs below**: paused, the video follows the cursor in the graphs and the track map. **Click** a graph to jump there (playing, it goes on playing from there), **drag** a graph to move along the lap, **Shift + drag** to zoom in.
+- **Optimal lap**: with **Only laps with video**, the [optimal lap](Optimal-lap) plays piece by piece, each from its own lap's recording.
 - **Size**: Normal keeps the graphs in view, Large uses the whole window height, Full screen the whole screen (Esc to leave).
 
 ## Sync

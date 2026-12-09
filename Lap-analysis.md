@@ -27,6 +27,10 @@ The difference over the lap, where the second lap lost and gained the most (clic
 
 ![The Brakes set](images/analysis-brakes.jpg)
 
+## Optimal lap
+
+**Add optimal lap** on a lap's card adds the fastest lap you could really have driven in that session: your laps pieced together only where the car was in the same state. Its joins are dots in the graphs and on the map. See [Optimal lap](Optimal-lap).
+
 ## Track map
 
 The Track card shows the circuit in **2D**, in [3D](3D-track-view) on the real terrain, or as [video](Video-telemetry) when the laps were recorded with OBS.

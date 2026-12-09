@@ -38,7 +38,7 @@ AC writes no telemetry files of its own, so SetupMan records it: see [AC and AC 
 ### AC EVO
 Setups are `.carsetup` files. The file does not name its settings: the settings SetupMan is sure of can be changed, the others are only shown. Values are stored in real units.
 
-- **Limits** of 71 cars are known, with the game's steps. Values outside are refused. They belong to one build of the game: after an update they are only marked in orange, until they are checked again.
+- **Limits** of 77 cars are known (AC EVO 0.10), with the game's steps. Values outside are refused. They belong to one build of the game: after an update they are only marked in orange, until they are checked again.
 - **Laps** are recorded, with pit stop advice. AC EVO does not show which setup you opened, so SetupMan goes by the **values** (fuel, TC, ABS); setups with equal values can't be told apart.
 - **Telemetry** comes from AC EVO's own MoTeC files (`Saved Games\ACE\MoTec`), for as many laps as the setup's Telemetry laps value.
 

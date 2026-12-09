@@ -24,7 +24,8 @@
 | **Clean lap** | A valid lap that is not an out-lap, in-lap or lap with a stop. Used for averages. |
 | **Full lap** | A telemetry lap that starts and ends at the line and is as long as the track. Pit lane laps included. |
 | **No data** | A telemetry lap ACC kept only the lap time of. |
-| **Reference lap** | The lap marked with a star for a car on a track, to compare others against. |
+| **Optimal lap** | Your laps of one session and setup version pieced together, joined only where the car was in the same state on both laps. See [Optimal lap](Optimal-lap). |
+| **Reference lap** | The lap marked with a star for a car on a track, to compare others against, or an optimal lap made the reference. |
 | **Extra telemetry log** | SetupMan's own recording while you drive: car position, fuel, lap validity, brake wear and more. |
 | **Data pack** | A ZIP with setups, laps and telemetry for other SetupMan users. |
 | **External** | A setup or lap from someone else's data pack. |

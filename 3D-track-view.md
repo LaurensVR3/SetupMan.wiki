@@ -12,6 +12,7 @@ Select **3D** on the Track card of the [lap analysis](Lap-analysis). Every lap i
 - The **i** button explains how to move around: drag to rotate, right-drag to move, wheel to zoom. The camera stays where you put it.
 - Point at the graphs and a marker per lap shows exactly where the car was; click a line to move the cursor there.
 - The 3D view stays at the top while you scroll through the graphs below it.
+- An [optimal lap](Optimal-lap) is drawn on the line of each of its pieces, with its joins as dots.
 
 ## Position
 
